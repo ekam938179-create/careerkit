@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Intake form - Career Kit</title>
+<meta name="description" content="Career Kit order details form. Your answers stay in your browser until you copy and send them.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="index.html">Career<span>Kit</span></a>
+  <nav>
+    <a href="index.html#packages">Packages</a>
+    <a href="index.html#how">How to order</a>
+    <a href="index.html#samples">Samples</a>
+    <a href="index.html#faq">FAQ</a>
+  </nav>
+</div></header>
+
+<main class="legal"><div class="wrap">
+<h1>Order details (intake form)</h1>
+<p class="updated">Takes about 10 minutes. Only real facts, please. We never invent degrees, jobs or numbers.</p>
+
+<div class="note">
+  <h3>How this form works (please read)</h3>
+  <ul>
+    <li><b>Nothing is saved on any server.</b> This page does not send your answers anywhere. They stay in your browser until you copy them.</li>
+    <li>When you finish, press <b>Copy my answers</b> (or <b>Download as a text file</b>).</li>
+    <li><b>Send</b> the copied text, together with your <b>payment screenshot</b> and the <b>UTR / transaction ID</b>, by replying in the same chat or place where you found this page. If you have an old resume, attach it too (PDF or DOCX).</li>
+    <li>Do <b>not</b> enter Aadhaar, PAN, bank numbers, UPI PIN, OTP or passwords.</li>
+  </ul>
+</div>
+
+<form class="form" id="intake" autocomplete="on" novalidate>
+
+<h2>1. Your order</h2>
+<label for="package">Which package are you ordering? <span class="req">*</span></label>
+<select id="package" name="package" data-label="Package" required>
+  <option value="">-- choose --</option>
+  <option>Resume (Rs. 499)</option>
+  <option>Resume + Cover Letter (Rs. 799)</option>
+  <option>Career Kit: Resume + Cover Letter + LinkedIn (Rs. 1,499)</option>
+</select>
+<div class="check"><input type="checkbox" id="addon" name="addon" data-label="Portfolio add-on (+ Rs. 1,999)"><label for="addon">Add the Portfolio website (+ Rs. 1,999), only together with a package above</label></div>
+
+<label for="name">Full name (as it should appear on the resume) <span class="req">*</span></label>
+<input type="text" id="name" name="name" data-label="Full name" required>
+
+<label for="email">Your email (we send your files here) <span class="req">*</span></label>
+<input type="email" id="email" name="email" data-label="Email" required>
+
+<label for="phone">WhatsApp / phone number <span class="req">*</span></label>
+<input type="tel" id="phone" name="phone" data-label="Phone" required>
+<p class="hint">Shown on your resume. We do not call you.</p>
+
+<label for="city">City and state <span class="req">*</span></label>
+<input type="text" id="city" name="city" data-label="City and state" required>
+
+<label for="linkedin">LinkedIn profile URL</label>
+<input type="text" id="linkedin" name="linkedin" data-label="LinkedIn URL">
+
+<label for="links">GitHub / portfolio / other links to show</label>
+<input type="text" id="links" name="links" data-label="Other links">
+
+<h2>2. Your target</h2>
+<label for="role">Which job are you applying for? <span class="req">*</span></label>
+<input type="text" id="role" name="role" data-label="Target job" required>
+
+<label for="industry">Industry or type of company</label>
+<input type="text" id="industry" name="industry" data-label="Industry">
+
+<label for="jobpost">Paste the job post (text or link) - strongly recommended</label>
+<textarea id="jobpost" name="jobpost" data-label="Job post"></textarea>
+
+<label for="level">Which are you? <span class="req">*</span></label>
+<select id="level" name="level" data-label="Experience level" required>
+  <option value="">-- choose --</option>
+  <option>Fresher / student (0 years of full-time work)</option>
+  <option>1-3 years of experience</option>
+  <option>4-8 years of experience</option>
+  <option>9+ years of experience</option>
+  <option>Career change (different field than last job)</option>
+  <option>Returning after a career break</option>
+</select>
+
+<label for="pref_loc">Preferred location(s) / remote?</label>
+<input type="text" id="pref_loc" name="pref_loc" data-label="Preferred location">
+
+<label for="length">Which resume length do you prefer?</label>
+<select id="length" name="length" data-label="Preferred length">
+  <option value="">-- no preference --</option>
+  <option>1 page (recommended for under 8 years)</option>
+  <option>2 pages</option>
+</select>
+
+<h2>3. Your education</h2>
+<label for="edu">Highest degree, course, college/university, city, years (start - end) <span class="req">*</span></label>
+<textarea id="edu" name="edu" data-label="Education" required></textarea>
+
+<label for="marks">Marks / CGPA (add only if you want it shown)</label>
+<input type="text" id="marks" name="marks" data-label="Marks / CGPA">
+
+<label for="school">Class XII and Class X details (board, year, % - freshers only)</label>
+<textarea id="school" name="school" data-label="Class XII / X"></textarea>
+
+<label for="certs">Certifications and courses (name, issuer, year)</label>
+<textarea id="certs" name="certs" data-label="Certifications"></textarea>
+
+<h2>4. Your experience (skip if you are a fresher)</h2>
+<label for="jobs">For each job or internship (newest first): job title, company, city, start and end month/year, and 3 to 6 points on what you did</label>
+<textarea id="jobs" name="jobs" data-label="Experience"></textarea>
+
+<label for="numbers">Numbers you can honestly share (sales, targets, % growth, team size, money or time saved). Only true numbers.</label>
+<textarea id="numbers" name="numbers" data-label="Numbers"></textarea>
+
+<label for="best">Best achievement in your work</label>
+<textarea id="best" name="best" data-label="Best achievement"></textarea>
+
+<label for="gap">Any career gap (months / years), and whether you want it shown or skipped</label>
+<textarea id="gap" name="gap" data-label="Career gap"></textarea>
+
+<h2>5. Projects, skills, extras</h2>
+<label for="projects">Projects (name, tools used, what it does, link, result) - required for freshers</label>
+<textarea id="projects" name="projects" data-label="Projects"></textarea>
+
+<label for="skills">Skills (tools, software, languages, subjects). Only skills you can speak about in an interview. <span class="req">*</span></label>
+<textarea id="skills" name="skills" data-label="Skills" required></textarea>
+
+<label for="langs">Languages you speak (and level)</label>
+<input type="text" id="langs" name="langs" data-label="Languages">
+
+<label for="awards">Awards, positions of responsibility, volunteering, sports</label>
+<textarea id="awards" name="awards" data-label="Awards / extras"></textarea>
+
+<label for="exclude">Anything we should NOT include</label>
+<textarea id="exclude" name="exclude" data-label="Do not include"></textarea>
+
+<h2>6. Old documents and extras for your package</h2>
+<p class="hint">If you have an old resume, attach it when you send your answers.</p>
+
+<label for="cl">Cover letter only: company name, hiring manager name (if known), and why you want this job</label>
+<textarea id="cl" name="cl" data-label="Cover letter details"></textarea>
+
+<label for="li">LinkedIn only: copy your current Headline and About text here</label>
+<textarea id="li" name="li" data-label="Current LinkedIn text"></textarea>
+
+<label for="tone">Which tone do you prefer?</label>
+<select id="tone" name="tone" data-label="Tone">
+  <option value="">-- no preference --</option>
+  <option>Simple and direct</option>
+  <option>Professional and formal</option>
+  <option>Friendly and confident</option>
+</select>
+
+<h2>7. Portfolio add-on (only if you chose it)</h2>
+<label for="pf_projects">Which 3 to 5 projects or works should be on the page? (title, 1-2 lines, link)</label>
+<textarea id="pf_projects" name="pf_projects" data-label="Portfolio projects"></textarea>
+
+<label for="pf_bio">Your short bio (2 to 3 lines)</label>
+<textarea id="pf_bio" name="pf_bio" data-label="Portfolio bio"></textarea>
+
+<label for="pf_style">Preferred colours or example websites you like</label>
+<input type="text" id="pf_style" name="pf_style" data-label="Portfolio style">
+
+<h2>8. Payment</h2>
+<p class="hint">Pay by UPI to <b>8872779939@fam</b> (Ekamjot Singh). See the QR on the <a href="index.html#how">How to order</a> section.</p>
+<label for="utr">UPI transaction ID / UTR number <span class="req">*</span></label>
+<input type="text" id="utr" name="utr" data-label="UTR / transaction ID" required>
+
+<label for="amount">Amount paid (in Rs.) <span class="req">*</span></label>
+<input type="text" id="amount" name="amount" data-label="Amount paid" required>
+
+<label for="payer">Name shown in your UPI app <span class="req">*</span></label>
+<input type="text" id="payer" name="payer" data-label="Name in UPI app" required>
+
+<h2>9. Confirmation</h2>
+<div class="check"><input type="checkbox" id="c1" name="c1" data-label="Confirms details are true; understands AI-assisted drafts and no job guarantee" required><label for="c1">I confirm that all details are true and mine to share. I understand the drafts are AI-assisted and reviewed, and that there is no job guarantee. <span class="req">*</span></label></div>
+<div class="check"><input type="checkbox" id="c2" name="c2" data-label="Read Privacy Policy, Refund Policy and Terms" required><label for="c2">I have read the <a href="privacy.html">Privacy Policy</a>, <a href="refund.html">Refund Policy</a> and <a href="terms.html">Terms</a>. <span class="req">*</span></label></div>
+<div class="check"><input type="checkbox" id="c3" name="c3" data-label="18 or older (or parent/guardian ordering)" required><label for="c3">I am 18 or older (or a parent/guardian is placing this order). <span class="req">*</span></label></div>
+
+<div class="row-btns">
+  <button type="button" class="btn" id="copyBtn">Copy my answers</button>
+  <button type="button" class="btn alt" id="dlBtn">Download as a text file</button>
+</div>
+<div class="err" id="err" hidden></div>
+<div class="msg" id="ok" hidden></div>
+
+<label for="out">Your answers (you can also select and copy this text)</label>
+<textarea class="out" id="out" readonly placeholder="Press 'Copy my answers' to see your answers here."></textarea>
+</form>
+</div></main>
+
+<footer><div class="wrap">
+  <div class="links"><a href="privacy.html">Privacy Policy</a><a href="refund.html">Refund Policy</a><a href="terms.html">Terms of Service</a></div>
+  <p>Career Kit is run by Ekamjot Singh (India). Drafts are written by an AI assistant and checked against a quality checklist. We do not guarantee interviews or jobs. Contact: see the <a href="intake.html">intake page</a></p>
+  <p>Sample resumes on this site are for fictional people and are labelled as samples.</p>
+</div></footer>
+
+<script>
+(function(){
+  var form = document.getElementById('intake');
+  var out = document.getElementById('out');
+  var err = document.getElementById('err');
+  var ok = document.getElementById('ok');
+
+  function build(){
+    var missing = [];
+    var lines = ['Career Kit - Order Details', ''];
+    var fields = form.querySelectorAll('[data-label]');
+    fields.forEach(function(f){
+      var label = f.getAttribute('data-label');
+      var val;
+      if (f.type === 'checkbox') { val = f.checked ? 'Yes' : 'No'; if (f.required && !f.checked) missing.push(label); }
+      else { val = (f.value || '').trim(); if (f.required && !val) missing.push(label); }
+      if (val && val !== 'No') lines.push(label + ': ' + val);
+    });
+    return {text: lines.join('\n'), missing: missing};
+  }
+
+  function show(el, text){ el.textContent = text; el.hidden = false; }
+  function hide(el){ el.hidden = true; }
+
+  function prepare(){
+    var r = build();
+    hide(err); hide(ok);
+    if (r.missing.length) {
+      show(err, 'Please fill the required fields first: ' + r.missing.join('; '));
+      return null;
+    }
+    out.value = r.text;
+    return r.text;
+  }
+
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var text = prepare();
+    if (!text) return;
+    function fallback(){
+      out.focus(); out.select();
+      var done = false;
+      try { done = document.execCommand('copy'); } catch (e) {}
+      show(ok, done ? 'Copied. Now send this text with your payment screenshot and UTR.' : 'Could not copy automatically. Please select the text below and copy it yourself.');
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function(){
+        show(ok, 'Copied. Now send this text with your payment screenshot and UTR.');
+      }, fallback);
+    } else { fallback(); }
+  });
+
+  document.getElementById('dlBtn').addEventListener('click', function(){
+    var text = prepare();
+    if (!text) return;
+    var blob = new Blob([text], {type: 'text/plain'});
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'careerkit_order_details.txt';
+    document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    show(ok, 'Downloaded. Now send this file with your payment screenshot and UTR.');
+  });
+})();
+</script>
+</body>
+</html>
