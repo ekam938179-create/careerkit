@@ -130,3 +130,11 @@ pre.example{white-space:pre-wrap;word-break:break-word;font-family:ui-monospace,
 footer .links{margin-bottom:6px}
 .sample-thumb{height:auto}
 
+
+/* accessibility: touch targets and note heading */
+.note h2{margin:0 0 8px;color:#7a4b00;font-size:1.17rem}
+footer .links a{display:inline-block;padding:8px 4px;margin-right:14px}
+nav a{display:inline-block;padding:10px 4px}
+.related li{margin-bottom:6px}
+.related li a{display:inline-block;padding:4px 0}
+.breadcrumb a{display:inline-block;padding:6px 2px}
